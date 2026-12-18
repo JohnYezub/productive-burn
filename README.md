@@ -66,6 +66,6 @@ This workflow cannot reserve usage or guarantee billing limits. It never request
 
 Run `python3 -m unittest discover -s tests -v` for offline installer and layout checks. These checks do not measure model behavior. See [contributing](CONTRIBUTING.md).
 
-Other independent AI Detox Toolkit projects include **Quota Guard** for quota checks, **AI Sabbath** for handoffs before a break and **Hard Lock** for a voluntary local CLI gate.
+Other independent AI Detox Toolkit projects include [Quota Guard](https://github.com/JohnYezub/quota-guard) for quota checks, [AI Sabbath](https://github.com/JohnYezub/ai-sabbath) for handoffs before a break and [Hard Lock](https://github.com/JohnYezub/hard-lock) for a voluntary local CLI gate.
 
 Independent community project. No affiliation with OpenAI or Anthropic.
