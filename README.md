@@ -1,5 +1,7 @@
 # Productive Burn
 
+![Productive Burn banner](assets/banner.png)
+
 Use a spare 20 minutes to find a missing regression test, check a quickstart guide or prioritize a backlog. Productive Burn gives **Codex** and **Claude Code** a time budget, criteria for choosing useful work and a clear stopping point.
 
 Run it explicitly. By default it reads the project and returns a handoff in chat. It stops early when there is nothing worth doing. [Quota Guard](#quota-and-time) is optional.
